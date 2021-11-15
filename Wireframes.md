@@ -6,7 +6,7 @@
     
 
 ## /your-shelter
- 
+ ![Shelter](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637019079/Capstone/your_shelter_uhnl7y.png)
 
 ## /browse
     
