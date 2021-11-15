@@ -49,6 +49,22 @@
 | dog_id          | integer   | not null              |
 | user_id         | integer   | not null              |
 | start_time      | datetime  | not null              |
-| end  _time      | datetime  | not null              |
+| end_time        | datetime  | not null              |
+* `dog_id` references `dogs` table
+* `user_id` references `users` table
+
+## Reviews
+| **column name** | **data type** | **details**       |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| dog_id          | integer   | not null              |
+| user_id         | integer   | not null              |
+| created_at      | datetime  | not null              |
+| comment         | text      | not null              |
+| behavior        | integer   | not null              |
+| kindness        | integer   | not null              |
+| loudness        | integer   | not null              |
+| energy          | integer   | not null              |
+
 * `dog_id` references `dogs` table
 * `user_id` references `users` table
