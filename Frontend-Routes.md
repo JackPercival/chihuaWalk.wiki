@@ -15,3 +15,6 @@
 
 ## /shelters/:shelterId
     Single shelter page- view shelter info and its dogs
+
+## /account-settings
+    View your account settings and edit them (name, password, profile icon, email)
