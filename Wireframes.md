@@ -12,10 +12,10 @@
  ![Browse](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637019992/Capstone/browse_qjmtru.png)
 
 ## /dogs/:dogId
-    
+   
 
 ## /shelters/:shelterId
-    
+![Shelter](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637020310/Capstone/singleShelter_ew11nf.png)
 
 ## /account-settings
     
