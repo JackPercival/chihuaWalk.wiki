@@ -1,4 +1,4 @@
-![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637012652/Capstone/DogWalk_aeqph6.png)
+![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637013711/Capstone/DogWalk_ogsyhy.png)
 
 ## Users
 | **column name** | **data type** | **details**       |
