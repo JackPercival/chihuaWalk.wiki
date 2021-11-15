@@ -20,38 +20,23 @@
 ## Walks (Reservations)
 * Logged in users can see the walks they have scheduled (past and future walks)
 * Logged in users can schedule a walk with a dog
-* Logged in users can edit a walk with a dog (change date/time)
+* Logged in users can edit a walk with a dog (if it has not occurred yet)
 * Logged in users can delete a walk (if it has not occurred yet) 
 
 ## Reviews
-* Logged in users can see reviews of dogs
+* All users can see reviews of dogs
 * Logged in users can add a review of a dog (if they have previously walked the dog)
 * Logged in users can edit a review
 * Logged in users can delete a review
 
-
-## Broad Search
-Use keywords to search through servers and users
-
-
 # Bonus Feature List
 
-## Private Messaging
-* Logged in users can create messages to send to a specific user
-* Logged in users can view messages in from a specific user
-* Logged in users can update messages they have sent to the user
-* Logged in users can delete messages they have sent to the user
+## Search
+* All users can search by location, shelter name, dog breed
 
-## Search In Private Messaging
-* Logged in users can search for different users they have messaged previously
-
-
-## Live Messaging
-* Logged in users can create messages in specific channels
-* Logged in users can view messages in specific channels
-* Logged in users can update messages in specific channels
-* Logged in users can delete messages in specific channels
+## Google Maps API
+* View shelters and dogs on a map, sort by distance
 
 ## AWS Upload
-* Logged in users can upload images for both the server and their profile picture though AWS
+* Logged in users can upload images for user profile picture and dog pictures
 
