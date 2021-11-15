@@ -7,6 +7,6 @@ Welcome to the [UpdateName] wiki!
 ## [Feature List](https://github.com/JackPercival/Capstone/wiki/Feature-List)
 List of features needed for the minimum viable product
 
-## [Database Schema](https://github.com/JackPercival/soccr/wiki/Database-Schema)
+## [Database Schema](https://github.com/JackPercival/Capstone/wiki/Database-Schema)
 Schema of the PostgresQL database
 
