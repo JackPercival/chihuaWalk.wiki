@@ -1,1 +1,25 @@
-123
+![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637012652/Capstone/DogWalk_aeqph6.png)
+
+## Users
+| **column name** | **data type** | **details**       |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| first_name      | string    | not null              |
+| last_name       | string    | not null              |
+| email           | string    | not null, unique      |
+| profile_pic     | string    | nullable              |
+| hashed_password | string    | not null              |
+
+## Shelters
+| **column name** | **data type** | **details**       |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name            | string    | not null              |
+| owner_id        | integer   | not null              |
+| address         | string    | not null, unique      |
+| city            | string    | not null              |
+| state           | string    | not null              |
+| country         | string    | not null              |
+| latitude        | decimal   | not null              |
+| longitude       | decimal   | not null              |
+* `user_id` references `users` table
