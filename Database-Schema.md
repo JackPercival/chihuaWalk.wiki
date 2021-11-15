@@ -23,3 +23,23 @@
 | latitude        | decimal   | not null              |
 | longitude       | decimal   | not null              |
 * `user_id` references `users` table
+
+## Dogs
+| **column name** | **data type** | **details**       |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name            | string    | not null              |
+| breed           | string    | not null              |
+| description     | text      | not null              |
+| shelter_id      | integer   | not null              |
+
+* `shelter_id` references `shelters` table
+
+## Images
+| **column name** | **data type** | **details**       |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| dog_id          | integer   | not null              |
+| url             | string    | not null              |
+
+* `dog_id` references `dogs` table
