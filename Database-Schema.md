@@ -15,7 +15,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | name            | string    | not null              |
-| owner_id        | integer   | not null              |
+| user _id        | integer   | not null              |
 | address         | string    | not null, unique      |
 | city            | string    | not null              |
 | state           | string    | not null              |
@@ -32,7 +32,6 @@
 | breed           | string    | not null              |
 | description     | text      | not null              |
 | shelter_id      | integer   | not null              |
-
 * `shelter_id` references `shelters` table
 
 ## Images
@@ -41,5 +40,15 @@
 | id              | integer   | not null, primary key |
 | dog_id          | integer   | not null              |
 | url             | string    | not null              |
-
 * `dog_id` references `dogs` table
+
+## Walks
+| **column name** | **data type** | **details**       |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| dog_id          | integer   | not null              |
+| user_id         | integer   | not null              |
+| start_time      | datetime  | not null              |
+| end  _time      | datetime  | not null              |
+* `dog_id` references `dogs` table
+* `user_id` references `users` table
