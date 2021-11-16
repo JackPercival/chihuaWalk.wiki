@@ -15,3 +15,5 @@
   
 ## /account-settings
 ![Account info](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637020876/Capstone/accountInfo_zxibkc.png)   
+
+## /search
