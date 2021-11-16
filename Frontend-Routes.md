@@ -8,7 +8,7 @@
     Your Dogs page- review your dog info
 
 ## /browse
-    Browse page- show all shelters and dogs
+    Browse page- show all dogs
 
 ## /dogs/:dogId
     Single dog page- schedule walk and read dog info and review
