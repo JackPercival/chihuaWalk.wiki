@@ -24,7 +24,7 @@
 | country         | string    | not null              |
 | latitude        | decimal   | not null              |
 | longitude       | decimal   | not null              |
-* `shelter_id` references `shelters` table
+* `owner_id` references `owners` table
 
 ## Images
 | **column name** | **data type** | **details**       |
