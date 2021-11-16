@@ -12,6 +12,8 @@
  ![Browse](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637024626/Capstone/browse_t0baje.png)
 
 ## /dogs/:dogId
+![Dog page](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637026375/Capstone/dog1_dcgyjg.png)
+![Dog page](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637026375/Capstone/dog2_clwsm8.png)
   
 ## /account-settings
 ![Account info](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637020876/Capstone/accountInfo_zxibkc.png)   
