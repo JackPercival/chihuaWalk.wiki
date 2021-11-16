@@ -10,20 +10,6 @@
 | profile_pic     | string    | nullable              |
 | hashed_password | string    | not null              |
 
-## Shelters
-| **column name** | **data type** | **details**       |
-|-----------------|-----------|-----------------------|
-| id              | integer   | not null, primary key |
-| name            | string    | not null              |
-| user _id        | integer   | not null              |
-| address         | string    | not null, unique      |
-| city            | string    | not null              |
-| state           | string    | not null              |
-| country         | string    | not null              |
-| latitude        | decimal   | not null              |
-| longitude       | decimal   | not null              |
-* `user_id` references `users` table
-
 ## Dogs
 | **column name** | **data type** | **details**       |
 |-----------------|-----------|-----------------------|
