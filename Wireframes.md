@@ -6,7 +6,7 @@
     
 
 ## /your-dogs
- ![Your Dogs](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637024651/Capstone/yourDogs_m9qm3s.png)
+ ![Your Dogs](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637026898/Capstone/youdogs_r4kvld.png)
 
 ## /browse
  ![Browse](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637024626/Capstone/browse_t0baje.png)
