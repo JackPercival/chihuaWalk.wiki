@@ -61,3 +61,7 @@
 
 * `dog_id` references `dogs` table
 * `user_id` references `users` table
+
+## Future Enhancements
+* Create a Shelter table that holds Shelter information. Each dog would have an associated shelter_id (which holds all the address information)
+* Create a Breeds table that holds dog breeds. Each dog would have an associated breed_id
