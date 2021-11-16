@@ -1,4 +1,4 @@
-![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637013711/Capstone/DogWalk_ogsyhy.png)
+![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637023491/Capstone/dbSchema_u4ibcc.png)
 
 ## Users
 | **column name** | **data type** | **details**       |
@@ -31,7 +31,13 @@
 | name            | string    | not null              |
 | breed           | string    | not null              |
 | description     | text      | not null              |
-| shelter_id      | integer   | not null              |
+| user _id        | integer   | not null              |
+| address         | string    | not null, unique      |
+| city            | string    | not null              |
+| state           | string    | not null              |
+| country         | string    | not null              |
+| latitude        | decimal   | not null              |
+| longitude       | decimal   | not null              |
 * `shelter_id` references `shelters` table
 
 ## Images
