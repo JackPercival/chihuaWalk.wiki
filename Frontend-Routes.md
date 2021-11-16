@@ -18,3 +18,6 @@
 
 ## /account-settings
     View your account settings and edit them (name, password, profile icon, email)
+
+## /search
+    View search results
