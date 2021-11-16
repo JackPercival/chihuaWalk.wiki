@@ -1,4 +1,4 @@
-![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637023491/Capstone/dbSchema_u4ibcc.png)
+![Database Schema](https://res.cloudinary.com/dt8q1ngxj/image/upload/v1637024813/Capstone/dbSchema_jtjff6.png)
 
 ## Users
 | **column name** | **data type** | **details**       |
@@ -17,6 +17,7 @@
 | name            | string    | not null              |
 | breed           | string    | not null              |
 | description     | text      | not null              |
+| weight          | integer   | not null              |
 | user _id        | integer   | not null              |
 | address         | string    | not null, unique      |
 | city            | string    | not null              |
