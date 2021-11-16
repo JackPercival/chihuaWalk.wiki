@@ -1,7 +1,6 @@
 ## Account
 * Logged in users can view their name, email, and photo
 * Logged in users update their name, email, photo, and password
-* Logged in users can delete their account
 * Logged out users can Log In
 * Logged out users can create an account
 
