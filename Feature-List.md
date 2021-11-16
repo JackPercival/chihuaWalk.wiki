@@ -5,17 +5,11 @@
 * Logged out users can Log In
 * Logged out users can create an account
 
-## Shelter
-* Logged in users can create a shelter
-* All users can view shelters
-* Logged in users can update a shelter that they own
-* Logged in users can delete shelters they are the owner of
-
 ## Dogs
 * All users can view dogs
-* Logged in users can add dogs to a shelter if they own the shelter
+* Logged in users can add dogs
 * Logged in users can edit dog information 
-* Logged in users can remove dogs from shelters that they own
+* Logged in users can remove dogs 
 
 ## Walks (Reservations)
 * Logged in users can see the walks they have scheduled (past and future walks)
@@ -32,11 +26,13 @@
 # Bonus Feature List
 
 ## Search
-* All users can search by location, shelter name, dog breed
+* All users can search by location, dog breed, dog name, etc.
 
 ## Google Maps API
-* View shelters and dogs on a map, sort by distance
+* View dogs on a map, sort by distance
 
 ## AWS Upload
 * Logged in users can upload images for user profile picture and dog pictures
 
+## Shelters
+* Add dogs to a shelter, so users can browse shelters to find a dog to walk
