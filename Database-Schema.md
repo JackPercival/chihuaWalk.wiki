@@ -19,7 +19,7 @@
 | description     | text      | not null              |
 | weight          | integer   | not null              |
 | user _id        | integer   | not null              |
-| address         | string    | not null, unique      |
+| address         | string    | not null      |
 | city            | string    | not null              |
 | state           | string    | not null              |
 | country         | string    | not null              |
