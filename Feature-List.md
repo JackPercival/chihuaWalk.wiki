@@ -18,7 +18,7 @@
 
 ## Reviews
 * All users can see reviews of dogs
-* Logged in users can add a review of a dog (if they have previously walked the dog)
+* Logged in users can add a review of a dog
 * Logged in users can edit a review
 * Logged in users can delete a review
 
